@@ -2,6 +2,29 @@ import type { BlogPost } from '../types'
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 'figma-publicar-skills-plantillas-por-workspace',
+    title: 'Las skills del agente de Figma ahora se publican por área, no solo para toda la empresa',
+    date: '2026-11-30',
+    dateLabel: '30 de noviembre, 2026',
+    tags: ['Figma', 'Design Systems', 'IA'],
+    excerpt:
+      'Figma permite publicar las skills de su agente y las plantillas de FigJam, Slides y Make a un workspace, entre el nivel de equipo y el de organización. Repaso qué cambia y por qué es, sobre todo, una decisión de gobernanza del design system.',
+    content: [
+      'El 30 de noviembre de 2026, Figma anunció que las skills de su agente y las plantillas de FigJam, Figma Slides y Figma Make ahora se pueden publicar a un workspace, además de las opciones que ya existían para publicarlas a un equipo o a toda la organización. Según la nota de lanzamiento, la idea es dar más control sobre cómo se distribuyen los recursos internos dentro de una unidad de negocio o un departamento. Se está desplegando en los planes Enterprise.',
+      'Conviene aclarar qué es una skill en Figma. Según su centro de ayuda, es un archivo Markdown que sigue la especificación Agent Skills y que empaqueta un flujo de trabajo repetible como instrucciones reutilizables para el agente. Funciona donde el agente está disponible, como Figma Design y Figma Make, y se invoca con un comando del tipo /design-crit. Puede combinarse con conectores para traer contexto de herramientas como Notion o Google Drive.',
+      'La publicación tiene reglas concretas. Para publicar una skill a un equipo o a un workspace, el archivo desde el que se publica tiene que estar dentro de un equipo, y solo se puede publicar al equipo o workspace donde está ese archivo, o bien a toda la organización. Si quien la publicó la elimina, desaparece para todas las personas que la usaban.',
+      'A primera vista parece un ajuste administrativo, pero toca algo central de cualquier design system: la gobernanza. En empresas grandes, y la banca es un buen ejemplo, cada área suele tener reglas propias: flujos regulados, textos legales, validaciones o tonos de comunicación que no aplican al resto. Publicar todo a nivel de organización llena de ruido a quienes no lo necesitan; dejarlo en un solo equipo lo aísla de quienes sí.',
+      'El workspace ocupa justo ese punto intermedio, y eso cambia la conversación. Hasta ahora, gobernar un design system era sobre todo decidir qué componentes y tokens eran oficiales y quién los mantenía. Con agentes de por medio, se suma una capa nueva: las instrucciones que sigue el agente cuando trabaja con esos componentes.',
+      'Por eso creo que la pregunta importante no es técnica, sino de responsabilidad. Una skill desactualizada no se “interpreta con criterio”: se aplica tal cual, y más rápido que cualquier persona. Si un área va a publicar sus propias skills, necesita también un dueño claro, una forma de revisarlas y un criterio para retirarlas cuando dejan de servir.',
+      'Mi recomendación para equipos que empiecen a usarlas sería tratarlas como cualquier otra pieza del design system: con nombre claro, una descripción de para qué sirven, alguien responsable y revisiones periódicas. Lo que se publica para un agente también es documentación, y merece el mismo cuidado que la que escribimos para personas.',
+    ],
+    image: '/blog/figma-publicar-skills-plantillas-por-workspace.png',
+    imageAlt:
+      'Tarjeta con el titular "Las skills del agente de Figma ahora se publican por área, no solo para toda la empresa" y tres niveles de publicación: Equipo, ya existía; Workspace, un área o departamento, nuevo; Organización, ya existía.',
+    sourceUrl: 'https://www.figma.com/release-notes/',
+    sourceLabel: 'Figma',
+  },
+  {
     id: 'canva-abre-diseno-a-agentes-ia-mcp-api-cli',
     title: 'Canva abre sus herramientas de diseño a agentes de IA y desarrolladores',
     date: '2026-11-27',
