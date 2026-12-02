@@ -2,6 +2,29 @@ import type { BlogPost } from '../types'
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 'amazon-ergo-modelo-abierto-ingenieria-software',
+    title: 'Amazon lanza Ergo, un modelo de pesos abiertos para programar con agentes',
+    date: '2026-12-02',
+    dateLabel: '2 de diciembre, 2026',
+    tags: ['IA', 'Agentes', 'Desarrollo'],
+    excerpt:
+      'Amazon presentó Ergo, un modelo de pesos abiertos pensado para ingeniería de software y flujos con agentes. Repaso lo que anunció y por qué, si un documento de diseño pasa a ser la instrucción directa para un agente, la calidad de la especificación importa más que nunca.',
+    content: [
+      'El 1 de diciembre de 2026, Amazon presentó Amazon Ergo, un modelo de razonamiento agéntico desarrollado por su equipo de investigación en modelos de frontera. La compañía lo describe como un modelo de pesos abiertos orientado a la ingeniería de software y a los flujos de trabajo con agentes, y lo posiciona como uno de los más rápidos y de menor costo disponibles hoy.',
+      'Según el anuncio, Ergo puede ejecutar tareas largas de varios pasos de forma autónoma: explora el problema, verifica su propio trabajo y se detiene cuando la tarea está completa. Amazon afirma que es el primero entre los modelos de pesos abiertos de Estados Unidos en los siete benchmarks de código que reporta. En AI SWE, una prueba interna, promedia 14,3 minutos y 1,41 dólares por tarea.',
+      'Conviene leer esas cifras con el contexto que la propia página entrega: son resultados reportados por Amazon y, en algunos benchmarks, otros modelos abiertos obtienen puntajes más altos. Lo relevante no es tanto el ranking como la dirección: los modelos que programan de punta a punta ya no son exclusivos de unos pocos proveedores cerrados.',
+      'La frase del anuncio que más me hizo pensar es otra: los equipos pueden entregarle un documento de diseño y obtener una funcionalidad operativa. Es una promesa atractiva, y también una que traslada la responsabilidad hacia el documento.',
+      'En proyectos de banca y fintech aprendí que el handoff entre diseño y desarrollo casi nunca falla por el código. Falla por lo que la especificación no decía: un estado de error que nadie dibujó, una regla de negocio implícita, un caso borde que se resolvía conversando en el pasillo. Una persona pregunta cuando algo no calza; un agente que trabaja solo durante varios pasos puede, simplemente, decidir.',
+      'Por eso creo que el impacto más interesante de estos modelos está antes del código. Si el documento pasa a ser la instrucción directa para un agente, cada ambigüedad se transforma en una decisión que nadie tomó a conciencia. Escribir especificaciones con estados completos, criterios de aceptación explícitos y requisitos de accesibilidad deja de ser una buena práctica para convertirse en la forma de controlar qué se construye.',
+      'Los pesos abiertos agregan otra capa a la conversación, especialmente para equipos que necesitan más control sobre dónde y cómo corren sus herramientas. Pero el aprendizaje de fondo es el mismo con cualquier modelo: mientras mejor sea la especificación, menos espacio queda para que el agente adivine.',
+    ],
+    image: '/blog/amazon-ergo-modelo-abierto-ingenieria-software.png',
+    imageAlt:
+      'Tarjeta con el titular "Amazon Ergo: un modelo de pesos abiertos para programar con agentes" y dos datos: 7 de 7 benchmarks de código donde lidera entre los modelos abiertos de EE.UU., según Amazon; y 14,3 minutos y US$ 1,41 por tarea en promedio en su prueba interna AI SWE.',
+    sourceUrl: 'https://www.aboutamazon.com/amazon-ergo',
+    sourceLabel: 'About Amazon',
+  },
+  {
     id: 'copilot-jetbrains-tareas-programadas-agente',
     title: 'Copilot en JetBrains ya ejecuta tareas programadas sin que nadie lo invoque',
     date: '2026-11-30',
