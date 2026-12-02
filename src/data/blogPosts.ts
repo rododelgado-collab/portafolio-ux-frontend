@@ -2,6 +2,29 @@ import type { BlogPost } from '../types'
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 'copilot-jetbrains-tareas-programadas-agente',
+    title: 'Copilot en JetBrains ya ejecuta tareas programadas sin que nadie lo invoque',
+    date: '2026-11-30',
+    dateLabel: '30 de noviembre, 2026',
+    tags: ['IA', 'GitHub Copilot', 'Desarrollo'],
+    excerpt:
+      'GitHub sumó a Copilot para JetBrains la posibilidad de crear tareas automatizadas que corren en un horario fijo, en preview. Repaso qué trae la actualización y por qué el desafío real está en cómo se especifican esas tareas.',
+    content: [
+      'El 30 de noviembre de 2026, GitHub publicó una actualización de Copilot para los IDE de JetBrains. La novedad principal se llama Automation y está en preview: permite crear tareas automatizadas y ejecutarlas de forma periódica, según un horario. La nota no detalla requisitos de plan ni una versión mínima del plugin para esta función.',
+      'La actualización trae otras piezas. El agente de Copilot ahora admite modelos de Microsoft Foundry y Azure OpenAI, con la opción de elegir el nivel de razonamiento, y los agentes personalizados usan automáticamente el primer modelo disponible de su lista de preferencia. Además, una sesión abierta desde la app de Copilot se puede retomar directamente en IntelliJ IDEA, y la integración con el servidor MCP integrado de JetBrains pasa a estar disponible de forma general en las versiones 2026.1 y posteriores.',
+      'También hay un cambio de soporte que conviene anotar: Copilot deja de dar soporte a los IDE de JetBrains 2025.2, así que hay que actualizar a 2025.3 o superior para seguir recibiendo mejoras.',
+      'Lo que más me interesa de todo esto no es la automatización en sí, sino el cambio de rol que implica. Hasta ahora, el asistente de código respondía cuando alguien le preguntaba. Con tareas programadas, empieza a trabajar sin que nadie lo invoque, en un horario definido de antemano.',
+      'En proyectos grandes, como los de banca, buena parte de la calidad depende de revisiones recurrentes que alguien tiene que acordarse de hacer. Delegar esa constancia a un agente suena muy bien, pero exige un trabajo previo que no siempre se hace: definir con precisión qué debe revisar, qué hacer cuando encuentra algo y a quién le llega el resultado.',
+      'Ahí aparece un riesgo poco evidente. Una instrucción ambigua en un chat se corrige en la siguiente respuesta. Una tarea programada mal especificada no falla una vez: falla todas las semanas, puntualmente, y puede pasar tiempo antes de que alguien lo note.',
+      'Por eso creo que estas funciones piden tratar cada tarea automatizada como un pequeño producto: con un objetivo claro, criterios de éxito explícitos, un responsable y una revisión periódica de si sigue sirviendo. Es el mismo cuidado que ponemos al documentar un componente para que otra persona lo use sin adivinar, solo que ahora quien lo usa es un agente.',
+    ],
+    image: '/blog/copilot-jetbrains-tareas-programadas-agente.png',
+    imageAlt:
+      'Tarjeta con el titular "Copilot en JetBrains ya ejecuta tareas programadas sin que nadie lo invoque" y dos filas: Antes, responde cuando le preguntas; Ahora, corre tareas en un horario fijo, en preview.',
+    sourceUrl: 'https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/',
+    sourceLabel: 'GitHub Changelog',
+  },
+  {
     id: 'figma-publicar-skills-plantillas-por-workspace',
     title: 'Las skills del agente de Figma ahora se publican por área, no solo para toda la empresa',
     date: '2026-11-30',
