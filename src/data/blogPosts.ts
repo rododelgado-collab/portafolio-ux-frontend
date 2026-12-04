@@ -2,6 +2,28 @@ import type { BlogPost } from '../types'
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 'figma-evitar-drift-design-system-agentes-ia',
+    title: 'Cómo evitar que tu design system se desvíe cuando un agente de IA genera el código',
+    date: '2026-12-04',
+    dateLabel: '4 de diciembre, 2026',
+    tags: ['Design Systems', 'IA', 'Handoff'],
+    excerpt:
+      'En el blog de Figma, TJ Pitre explica cómo el código generado por agentes puede verse correcto y, aun así, perder la conexión con el design system. Repaso sus recomendaciones y por qué el conocimiento implícito del equipo ahora tiene que quedar escrito.',
+    content: [
+      'El 3 de diciembre de 2026, el blog de Figma publicó una guía de TJ Pitre sobre un problema que cualquier equipo con design system conoce: el drift. Son esas pequeñas desconexiones que se acumulan sin que nadie las note, como una instancia desacoplada o un color que debía ser un token y terminó escrito como valor hexadecimal.',
+      'La tesis del artículo es que los agentes de IA pueden arrastrar esos problemas al código generado y multiplicarlos más rápido. El ejemplo que usa es elocuente: dos botones idénticos en pantalla, uno conectado a la variable semántica del color primario y otro con el valor fijo. Visualmente no hay diferencia; en mantenibilidad, la diferencia es total. Según el autor, el riesgo de drift aparece en el momento mismo en que se pasa del diseño al código, y puede nacer tanto en el archivo de Figma como en el código generado.',
+      'Su propuesta tiene tres frentes. Primero, documentar las decisiones detrás de cada componente, pensando el contexto en cinco capas: tokens, componentes con sus variantes y estados, composición, reglas de producto y convenciones de ingeniería. Segundo, exigir que el agente reutilice los componentes existentes en lugar de crear copias, y que avise cuando falta una variante en vez de inventarla. Tercero, revisar ambos extremos: en Figma, que las variables sigan vinculadas en todas las variantes y estados; en el código, los imports y las referencias a tokens, apoyándose en tipos, reglas de lint y tests donde sea posible.',
+      'El artículo también menciona las herramientas de Figma que apuntan a este problema: el servidor MCP, que entrega contexto estructurado del diseño como propiedades de componentes y vínculos de variables; Code Connect, que mapea un componente de Figma con su implementación en código; y los archivos de guidelines, que permiten agregar a una librería publicada información que el agente no puede inferir por sí solo, como patrones y antipatrones.',
+      'Lo que más me resuena es la idea de que un design system funcionaba mientras el equipo lo conocía lo suficiente como para detectar lo que estaba fuera de lugar. En proyectos de banca y fintech aprendí que el handoff no termina cuando la pantalla se ve bien: lo que se sostiene en el tiempo es lo que queda documentado y conectado al sistema. Un agente no tiene ese conocimiento de pasillo; solo sabe lo que el design system le dice.',
+      'Por eso me parece valioso el consejo final: partir con un solo componente. Revisar sus vínculos, apuntar al agente a la implementación existente, generar un ejemplo pequeño e inspeccionar qué importó. Los errores que se repiten se convierten en reglas automáticas, y los que requieren criterio quedan registrados como decisiones. Es, en el fondo, el trabajo de orden que muchos equipos tenían pendiente; los agentes solo lo volvieron urgente.',
+    ],
+    image: '/blog/figma-evitar-drift-design-system-agentes-ia.png',
+    imageAlt:
+      'Tarjeta con el titular "Se ve igual, pero ya no es tu design system: cómo evitar el drift con agentes" y dos botones "Continuar" idénticos: uno conectado al token var(--color-bg-brand) y otro con un valor hexadecimal fijo, marcado como drift.',
+    sourceUrl: 'https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/',
+    sourceLabel: 'Blog de Figma',
+  },
+  {
     id: 'amazon-ergo-modelo-abierto-ingenieria-software',
     title: 'Amazon lanza Ergo, un modelo de pesos abiertos para programar con agentes',
     date: '2026-12-02',
