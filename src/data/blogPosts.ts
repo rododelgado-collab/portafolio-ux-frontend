@@ -2,6 +2,29 @@ import type { BlogPost } from '../types'
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 'typescript-7-1-rc-navegador-webassembly',
+    title: 'TypeScript 7.1 ya puede revisar tipos dentro del navegador',
+    date: '2026-12-08',
+    dateLabel: '8 de diciembre, 2026',
+    tags: ['TypeScript', 'Frontend', 'WebAssembly'],
+    excerpt:
+      'La versión candidata de TypeScript 7.1 trae un paquete experimental en WebAssembly para ejecutar el compilador en el navegador, además de mejoras de velocidad y memoria. Repaso lo que anunció el equipo y por qué los tipos importan tanto en el handoff.',
+    content: [
+      'El 4 de diciembre de 2026, Daniel Rosenwasser publicó en el blog oficial de TypeScript el anuncio de la versión candidata (RC) de TypeScript 7.1. Según el equipo, la versión ya está completa en funcionalidades y la estable debería llegar dentro de las próximas dos semanas, con muy pocos cambios aparte de correcciones críticas. Se puede probar con npm install -D typescript@rc.',
+      'La novedad que más me llamó la atención es el soporte experimental para WebAssembly. El paquete @typescript/typescript-wasip1-wasm incluye un archivo tsc.wasm que permite ejecutar TypeScript en entornos WebAssembly, incluidos los navegadores y VS Code para la web. El anuncio indica que esto también permite usar la 7.1 en el TypeScript Playground.',
+      'El rendimiento sigue mejorando frente a TypeScript 7. En las mediciones que publica el equipo, el chequeo de tipos de la documentación de MUI pasó de 19,1 a 8,77 segundos y usó un 49,2 % menos de memoria. En el código de VS Code, el tiempo bajó de 19,4 a 14,9 segundos. Son resultados del propio equipo sobre proyectos concretos, así que cada base de código verá cifras distintas.',
+      'La versión también estabiliza es2026 como opción de target y lib, agrega soporte para import attributes en declaraciones de módulos ambientales (útil para importar CSS o texto con tipos) y ordena su API en puntos de entrada separados, como typescript/sync, typescript/async y typescript/fs.',
+      'Hay dos cambios de comportamiento que conviene revisar antes de actualizar: chequeos más estrictos cuando se usan parámetros de tipo distributivos, que pueden obligar a modificar algo de código, y cambios en la generación de los tipos del DOM, que según el anuncio pueden afectar el chequeo de tipos.',
+      'En proyectos de banca donde hice handoff con equipos Angular, aprendí que los tipos son el contrato real entre lo que se diseña y lo que se construye. Los estados de un componente, sus variantes y las props que acepta dejan de ser una nota en Figma y pasan a ser algo que el compilador verifica.',
+      'Por eso me interesa que ese contrato pueda validarse en una herramienta web, sin instalar nada. Abre la puerta a que playgrounds, prototipos en código y la documentación de un design system revisen tipos al instante, cerca de donde diseñadores y desarrolladores conversan. Todavía es experimental, pero la dirección es clara: el chequeo de tipos se está volviendo más rápido, más liviano y más portátil.',
+    ],
+    image: '/blog/typescript-7-1-rc-navegador-webassembly.png',
+    imageAlt:
+      'Tarjeta con el titular "TypeScript 7.1 ya revisa tipos dentro del navegador", la mención al paquete experimental tsc.wasm y dos datos de la documentación de MUI: chequeo de tipos de 19,1 a 8,77 segundos y 49,2 % menos de memoria, según mediciones del equipo de TypeScript.',
+    sourceUrl: 'https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/',
+    sourceLabel: 'Blog de TypeScript',
+  },
+  {
     id: 'figma-evitar-drift-design-system-agentes-ia',
     title: 'Cómo evitar que tu design system se desvíe cuando un agente de IA genera el código',
     date: '2026-12-04',
