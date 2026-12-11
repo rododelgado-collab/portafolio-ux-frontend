@@ -2,6 +2,29 @@ import type { BlogPost } from '../types'
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 'chrome-css-wrapped-2026-33-funciones',
+    title: 'Chrome resume su año en CSS: 33 funciones que restan JavaScript',
+    date: '2026-12-11',
+    dateLabel: '11 de diciembre, 2026',
+    tags: ['CSS', 'Frontend', 'Accesibilidad'],
+    excerpt:
+      'Chrome publicó CSS Wrapped 2026, su resumen anual de novedades en CSS, HTML y UI, con 33 funciones destacadas. Repaso cómo está organizado y por qué los componentes nativos le cambian el trabajo a un design system.',
+    content: [
+      'El 8 de diciembre de 2026, el equipo de Chrome publicó CSS Wrapped 2026 en su blog para desarrolladores. Es la cuarta edición anual de este resumen, que recorre las mejoras de CSS, HTML y UI que llegaron a Chrome durante el año. Esta vez destaca 33 funciones, frente a las 17 de la edición 2024 y las 22 de la de 2025, y aclara que sigue siendo solo una selección de todo lo que se lanzó.',
+      'Las funciones están agrupadas en cinco categorías: componentes de UI fundamentales, interacciones dinámicas, layout y tipografía, productividad en CSS, y APIs nuevas que cambian la forma de construir y entregar sitios. Cada una tiene demos, código y artículos en el sitio interactivo que acompaña al anuncio.',
+      'En la categoría de componentes aparece el atributo focusgroup, que permite implementar el patrón "roving tabindex" sin JavaScript: navegar entre elementos de un grupo con las flechas y ocupar una sola parada de Tab. También aparece el select personalizable, que ahora suma el modo listbox, con selección simple y múltiple.',
+      'Otra función que me llamó la atención es el modo de tabs para scroll-marker-group. Según la página, replica el patrón de pestañas de WAI-ARIA y oculta del árbol de accesibilidad las diapositivas que no están activas. Es exactamente el tipo de detalle que en un carrusel hecho a mano suele quedar pendiente.',
+      'En proyectos de banca y fintech vi cuánto cuesta mantener componentes accesibles construidos desde cero. Cada selector, grupo de pestañas o carrusel propio necesitaba su lógica de teclado, sus roles ARIA y sus pruebas con lectores de pantalla, y cualquier cambio de diseño obligaba a revisar todo de nuevo.',
+      'Por eso veo valor en esta dirección. Si el navegador entrega el comportamiento de base, el design system puede concentrarse en lo que realmente lo diferencia: la marca, el contenido y la claridad de los estados. Menos JavaScript propio también significa menos código que probar y mantener en cada handoff.',
+      'La precaución es la de siempre: estas funciones llegaron a Chrome, pero antes de adoptarlas en producción hay que revisar el soporte en otros navegadores y definir un respaldo para quienes no las tengan. Usadas así, pueden ir reemplazando de a poco las soluciones a medida que hoy cargamos en cada proyecto.',
+    ],
+    image: '/blog/chrome-css-wrapped-2026-33-funciones.png',
+    imageAlt:
+      'Tarjeta con el titular "Chrome resume su año en CSS: 33 funciones que restan JavaScript", un gráfico de barras con las funciones destacadas en CSS Wrapped 2024 (17), 2025 (22) y 2026 (33), y las etiquetas focusgroup, select listbox y 5 categorías.',
+    sourceUrl: 'https://developer.chrome.com/blog/css-wrapped-2026',
+    sourceLabel: 'Blog de Chrome for Developers',
+  },
+  {
     id: 'typescript-7-1-rc-navegador-webassembly',
     title: 'TypeScript 7.1 ya puede revisar tipos dentro del navegador',
     date: '2026-12-08',
