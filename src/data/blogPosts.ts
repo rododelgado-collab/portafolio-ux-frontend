@@ -2,6 +2,31 @@ import type { BlogPost } from '../types'
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 'nextjs-benchmarks-diarios-regresiones',
+    title: 'Next.js frena regresiones antes de cada versión',
+    date: '2026-12-15',
+    dateLabel: '15 de diciembre, 2026',
+    tags: ['Next.js', 'Frontend', 'Performance'],
+    excerpt:
+      'El equipo de Next.js explicó cómo protege cada versión: benchmarks diarios sobre 48 aplicaciones de prueba, bloqueo de releases ante regresiones y evaluaciones con agentes de IA. Repaso los datos y por qué medir antes de actualizar también es UX.',
+    content: [
+      'El 10 de diciembre de 2026, Aurora Scharff y Jiwon Choi publicaron en el blog oficial de Next.js un artículo sobre cómo el equipo busca que cada versión deje las aplicaciones más seguras, rápidas y mejores. El texto se organiza en cuatro frentes: seguridad, detección de regresiones, herramientas para agentes de código y actualizaciones más simples.',
+      'En seguridad, el equipo muestra cómo creció el número de avisos publicados: 6 en 2024, 14 en 2025 y más de 51 en 2026. Lo explica con un proceso más activo de búsqueda de fallas, que incluye un programa de bug bounty con auditorías independientes, revisiones automáticas en los pull requests y un calendario mensual y predecible de versiones de seguridad. Next.js 16.5 sumó además un modo seguro experimental para la optimización de imágenes, que usa decodificadores en Rust dentro de entornos aislados con límites de memoria y tiempo.',
+      'La parte que más me interesó es la de regresiones. El equipo creó un sistema automatizado que llama Next.js Release Safety Net: cada día ejecuta benchmarks sobre 48 aplicaciones de prueba, que suman unos 18 millones de líneas de código, y mide confiabilidad, experiencia del visitante, velocidad de desarrollo y build, y costo de operación. Cuando una métrica empeora, un agente interno ayuda a encontrar el cambio responsable antes de que llegue a una versión estable.',
+      'Según el artículo, sobre esas mismas aplicaciones, la versión 16.5 logró builds en frío un 15,8 % más rápidos, bundles de servidor un 16,1 % más pequeños y una carpeta .next un 14,4 % más liviana. Para separar el ruido de las mediciones de una regresión real, el umbral diario de alerta ronda el 2,5 %, y una comparación semanal entre la última versión estable y la última prerelease detecta derivas más lentas.',
+      'El equipo también describe un nuevo conjunto de evaluaciones en el que agentes de IA construyen aplicaciones completas, como tiendas, sitios de contenido o dashboards, y luego se verifican con pruebas de Playwright sobre lo que ve el usuario. Con esta prueba más exigente, los modelos más avanzados resuelven entre un 8 % y un 42 % de las tareas al primer intento. Es una buena señal de honestidad: en vez de celebrar una prueba ya superada, la reemplazaron por una más difícil.',
+      'Por último, desde la 16.4, next dev y next build avisan cuando la versión instalada tiene vulnerabilidades conocidas, y el comando next upgrade puede delegar la actualización a un agente de código. La 16.5 agrega una opción para configurar un flujo de GitHub Actions que abre un pull request cuando sale una versión que calza con la política elegida.',
+      'En proyectos de banca y fintech aprendí que una actualización de dependencias no se aprueba por intuición. Hay que mostrar evidencia de que nada se rompe: rendimiento, seguridad y, sobre todo, la experiencia de la persona que usa la app. Ver a un framework aplicar esa misma disciplina a su propio proceso de releases me parece un buen estándar para cualquier equipo.',
+      'Para quienes trabajamos entre diseño y desarrollo, esto también es UX. Cada kilobyte que no viaja al navegador y cada segundo menos de espera son mejoras que el usuario no ve como funciones nuevas, pero sí siente. Medirlas de forma continua es la única manera de que no se pierdan entre versión y versión.',
+    ],
+    image: '/blog/nextjs-benchmarks-diarios-regresiones.png',
+    imageAlt:
+      'Tarjeta con el titular "Next.js frena regresiones antes de cada versión" y tres datos destacados: 48 apps de prueba con unos 18 millones de líneas, builds en frío 15,8 % más rápidos y bundles de servidor 16,1 % más pequeños.',
+    sourceUrl:
+      'https://nextjs.org/blog/how-nextjs-makes-your-apps-safer-faster-and-better-with-every-release',
+    sourceLabel: 'Blog oficial de Next.js',
+  },
+  {
     id: 'chrome-css-wrapped-2026-33-funciones',
     title: 'Chrome resume su año en CSS: 33 funciones que restan JavaScript',
     date: '2026-12-11',
