@@ -2,6 +2,29 @@ import type { BlogPost } from '../types'
 
 export const blogPosts: BlogPost[] = [
   {
+    id: 'figma-agente-memoria-comentarios-control-esfuerzo',
+    title: 'El agente de Figma ahora recuerda decisiones y responde en los comentarios',
+    date: '2026-12-16',
+    dateLabel: '16 de diciembre, 2026',
+    tags: ['Figma', 'IA', 'UX/UI'],
+    excerpt:
+      'Figma sumó memoria entre chats, cola de prompts, control de modelo y esfuerzo, y la opción de mencionar al agente en los comentarios. Repaso las novedades y por qué el contexto del equipo importa más que la velocidad.',
+    content: [
+      'El 15 de diciembre de 2026, Figma publicó en sus notas de versión una tanda de actualizaciones para el Figma agent, su agente de diseño dentro de Figma Design. Todas están disponibles para quienes tienen acceso al agente, aunque algunas se irán habilitando de forma gradual durante las próximas semanas.',
+      'Las que más me llamaron la atención apuntan al contexto de trabajo. La primera es la memoria: el agente conserva preferencias de diseño, objetivos del proyecto y decisiones tomadas entre distintos chats del mismo archivo. La segunda es la cola de prompts: mientras el agente trabaja puedes agregar instrucciones de seguimiento, que se ejecutan en orden y se pueden reordenar arrastrándolas.',
+      'La tercera es el control de modelo y esfuerzo, que permite elegir qué modelo usar y con qué nivel de esfuerzo, para equilibrar calidad, velocidad y consumo de créditos de IA. La cuarta es la posibilidad de mencionar a @Figma en un hilo de comentarios: el agente lee la conversación, hace preguntas cuando lo necesita y aplica los cambios. Memoria, control de modelo y comentarios son justamente las que llegarán de forma gradual.',
+      'El paquete incluye además efectos de vidrio con ajuste de esmerilado y refracción, búsqueda de skills, plugins y conectores de la Community desde el propio agente, importación de skills de agentes de terceros a través del servidor MCP de Figma, y adjuntar videos para guiar ediciones o recrear animaciones en Figma Motion.',
+      'Lo que más me interesa no es que el agente sea más rápido, sino que empiece a trabajar con el contexto del equipo. En proyectos de banca y fintech aprendí que muchas decisiones de diseño no quedan en la especificación: viven en los comentarios, en acuerdos de una revisión o en ajustes que pidió negocio a última hora. Cuando ese contexto se pierde, el siguiente cambio vuelve a abrir una discusión que ya estaba cerrada.',
+      'Que el agente lea el hilo antes de tocar el diseño, y que recuerde lo acordado en el archivo, apunta justo a ese problema. Eso sí, también obliga a cuidar cómo escribimos los comentarios: si el agente va a actuar sobre ellos, la claridad del feedback pasa a ser parte del proceso de diseño, igual que el handoff con desarrollo.',
+      'El control de esfuerzo también me parece relevante. No todo cambio necesita el modelo más potente, y decidir cuándo vale la pena gastar más créditos es una decisión de proceso, parecida a elegir qué fidelidad de prototipo usar en cada etapa. Tener esa elección a la vista ayuda a que el uso de IA en el equipo sea más consciente y predecible.',
+    ],
+    image: '/blog/figma-agente-memoria-comentarios-control-esfuerzo.png',
+    imageAlt:
+      'Tarjeta con el titular "El agente de Figma ahora recuerda decisiones y responde en los comentarios" y cuatro novedades destacadas: memoria, cola de prompts, modelo y esfuerzo, y @Figma en comentarios.',
+    sourceUrl: 'https://www.figma.com/release-notes/',
+    sourceLabel: 'Notas de versión de Figma',
+  },
+  {
     id: 'nextjs-benchmarks-diarios-regresiones',
     title: 'Next.js frena regresiones antes de cada versión',
     date: '2026-12-15',
